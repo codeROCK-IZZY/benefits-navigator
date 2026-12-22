@@ -1,0 +1,82 @@
+{
+ "rules": {
+  "n": 40,
+  "all_fields_right": 0.75,
+  "field_accuracy": 0.968,
+  "per_field": {
+   "state": 1.0,
+   "size": 0.95,
+   "adult_ages": 1.0,
+   "child_ages": 0.925,
+   "earned": 0.9,
+   "unearned": 1.0,
+   "rent": 0.975,
+   "childcare": 0.95,
+   "medical": 0.975,
+   "child_support": 1.0,
+   "assets": 1.0,
+   "pregnant": 1.0,
+   "disabled": 1.0,
+   "utilities": 1.0,
+   "asks": 0.85
+  },
+  "misses": [
+   "d23 asks: got ['household'] want []",
+   "d29 childcare: got 0 want 800",
+   "d37 child_ages: got [-1, 4] want [4, 4]",
+   "d37 asks: got ['ages'] want []",
+   "d39 earned: got 0 want 4100",
+   "d39 medical: got 4100.0 want 0",
+   "d39 asks: got ['income'] want []",
+   "d42 size: got 1 want 2",
+   "d42 child_ages: got [] want [6]",
+   "d46 earned: got 1054.0 want 1000",
+   "d51 size: got 1 want 2",
+   "d51 child_ages: got [] want [2]",
+   "d51 asks: got ['household'] want []",
+   "d54 earned: got 0 want 1600",
+   "d54 rent: got 2350.0 want 750",
+   "d54 asks: got ['income'] want []",
+   "d56 earned: got 0 want 1950",
+   "d56 childcare: got 1950.0 want 0",
+   "d59 asks: got ['household'] want []"
+  ]
+ },
+ "model + rules": {
+  "n": 40,
+  "all_fields_right": 0.775,
+  "field_accuracy": 0.978,
+  "per_field": {
+   "state": 1.0,
+   "size": 0.95,
+   "adult_ages": 1.0,
+   "child_ages": 0.95,
+   "earned": 0.95,
+   "unearned": 1.0,
+   "rent": 0.975,
+   "childcare": 0.95,
+   "medical": 0.975,
+   "child_support": 1.0,
+   "assets": 1.0,
+   "pregnant": 1.0,
+   "disabled": 1.0,
+   "utilities": 1.0,
+   "asks": 0.925
+  },
+  "misses": [
+   "d23 asks: got ['household'] want []",
+   "d29 childcare: got 0 want 800",
+   "d39 medical: got 4100.0 want 0",
+   "d42 size: got 1 want 2",
+   "d42 child_ages: got [] want [6]",
+   "d46 earned: got 1054.0 want 1000",
+   "d51 size: got 1 want 2",
+   "d51 child_ages: got [] want [2]",
+   "d51 asks: got ['household'] want []",
+   "d54 rent: got 2350.0 want 750",
+   "d56 earned: got 0 want 1950",
+   "d56 childcare: got 1950.0 want 0",
+   "d59 asks: got ['household'] want []"
+  ]
+ }
+}

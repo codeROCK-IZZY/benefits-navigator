@@ -1,0 +1,65 @@
+{
+ "households": 200,
+ "all_programs_agree": 0.985,
+ "programs": {
+  "snap": {
+   "compared": 200,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 1.0,
+   "median_abs_error": 0.0
+  },
+  "medicaid": {
+   "compared": 479,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0
+  },
+  "chip": {
+   "compared": 523,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0
+  },
+  "wic": {
+   "compared": 523,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0
+  },
+  "school_meals": {
+   "compared": 93,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0
+  },
+  "lifeline": {
+   "compared": 200,
+   "agreement": 0.99,
+   "missed": 2,
+   "extra": 0
+  },
+  "eitc": {
+   "compared": 200,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 1.0,
+   "median_abs_error": 0.0
+  },
+  "ctc": {
+   "compared": 200,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 0.99,
+   "median_abs_error": 0.0
+  }
+ },
+ "disagreements": [
+  "h0012 MD ctc: ours 1767 theirs 3109",
+  "h0160 AL lifeline: ours False theirs True",
+  "h0166 GA lifeline: ours False theirs True"
+ ]
+}

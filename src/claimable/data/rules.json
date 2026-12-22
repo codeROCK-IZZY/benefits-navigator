@@ -1,0 +1,1872 @@
+{
+ "as_of": "December 2026",
+ "sources": {
+  "fpl": {
+   "title": "HHS 2026 Poverty Guidelines, 91 FR (January 15, 2026)",
+   "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00755/annual-update-of-the-hhs-poverty-guidelines"
+  },
+  "snap_cola": {
+   "title": "USDA FNS, SNAP Fiscal Year 2027 Cost-of-Living Adjustments (as republished in Wisconsin DHS Operations Memo 26-32)",
+   "url": "https://www.dhs.wisconsin.gov/dms/memos/ops/dms-ops-2026-32.pdf"
+  },
+  "snap_income": {
+   "title": "7 CFR 273.9(b): what counts as income for SNAP",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.9#p-273.9(b)"
+  },
+  "snap_gross": {
+   "title": "7 CFR 273.9(a): gross income limit of 130% of poverty",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.9#p-273.9(a)"
+  },
+  "snap_net": {
+   "title": "7 CFR 273.9(a): net income limit of 100% of poverty",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.9#p-273.9(a)"
+  },
+  "snap_assets": {
+   "title": "7 CFR 273.8 resource limits; FY2027 amounts in the USDA COLA memo",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.8"
+  },
+  "snap_disabled": {
+   "title": "7 CFR 271.2: definition of an elderly or disabled member",
+   "url": "https://www.ecfr.gov/current/title-7/section-271.2"
+  },
+  "snap_work": {
+   "title": "7 U.S.C. 2015(o) as amended by P.L. 119-21 section 10102; USDA guidance on the time limit and its exceptions",
+   "url": "https://www.fns.usda.gov/snap/obbb-abawd-exemptions-implementation"
+  },
+  "snap_deductions": {
+   "title": "7 CFR 273.9(d): earned income, standard, dependent care and medical deductions",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.9#p-273.9(d)"
+  },
+  "snap_shelter": {
+   "title": "7 CFR 273.9(d)(6): excess shelter deduction and utility allowances",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.9#p-273.9(d)(6)"
+  },
+  "snap_benefit": {
+   "title": "7 CFR 273.10(e): benefit = maximum allotment minus 30% of net income",
+   "url": "https://www.ecfr.gov/current/title-7/section-273.10#p-273.10(e)"
+  },
+  "snap_bbce": {
+   "title": "Broad-based categorical eligibility, 7 CFR 273.2(j)(2); state limits from PolicyEngine US (gov/hhs/tanf/non_cash), which cites each state's manual",
+   "url": "https://www.fns.usda.gov/snap/broad-based-categorical-eligibility"
+  },
+  "snap_sua": {
+   "title": "USDA standard utility allowances by state, FY2026 table (latest in PolicyEngine US)",
+   "url": "https://www.fna.usda.gov/sites/default/files/resource-files/2026-05-21-SUA-Table-FY26.xlsx"
+  },
+  "medicaid_magi": {
+   "title": "42 CFR 435.603: MAGI household income",
+   "url": "https://www.ecfr.gov/current/title-42/section-435.603"
+  },
+  "medicaid_limits": {
+   "title": "Medicaid and CHIP income limits by state (CMS), as compiled in PolicyEngine US; limits include the 5% disregard",
+   "url": "https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels"
+  },
+  "chip_limits": {
+   "title": "CHIP income limits by state (CMS), as compiled in PolicyEngine US",
+   "url": "https://www.medicaid.gov/medicaid/national-medicaid-chip-program-information/medicaid-childrens-health-insurance-program-basic-health-program-eligibility-levels"
+  },
+  "medicaid_aged": {
+   "title": "Medicaid for people 65+ and people with disabilities (non-MAGI rules)",
+   "url": "https://www.medicaid.gov/medicaid/eligibility-policy/index.html"
+  },
+  "eitc": {
+   "title": "IRS Rev. Proc. 2025-32, section 4.06 (2026 EITC amounts); 26 U.S.C. 32",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  "ctc": {
+   "title": "26 U.S.C. 24 as amended by P.L. 119-21; IRS Rev. Proc. 2025-32 (2026 amounts)",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  "tax": {
+   "title": "IRS Rev. Proc. 2025-32: 2026 tax brackets and standard deduction",
+   "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  "wic": {
+   "title": "7 CFR 246.7: WIC income limit of 185% of poverty",
+   "url": "https://www.ecfr.gov/current/title-7/section-246.7"
+  },
+  "wic_adjunctive": {
+   "title": "7 CFR 246.7(d)(2)(vi): SNAP, Medicaid and TANF families meet WIC's income rule",
+   "url": "https://www.ecfr.gov/current/title-7/section-246.7#p-246.7(d)(2)(vi)"
+  },
+  "meals": {
+   "title": "7 CFR 245.1 and the 2026-27 income eligibility guidelines: free at 130%, reduced price at 185% of poverty",
+   "url": "https://www.ecfr.gov/current/title-7/part-245"
+  },
+  "meals_categorical": {
+   "title": "7 CFR 245.6(b): children in SNAP households are certified for free meals",
+   "url": "https://www.ecfr.gov/current/title-7/section-245.6"
+  },
+  "meals_universal": {
+   "title": "States that serve free school meals to all students (FRAC; state laws), as compiled in PolicyEngine US",
+   "url": "https://frac.org/hsmfa-report-2024"
+  },
+  "lifeline": {
+   "title": "47 CFR 54.409: Lifeline eligibility (135% of poverty or SNAP, Medicaid and others); 47 CFR 54.403 ($9.25 a month)",
+   "url": "https://www.ecfr.gov/current/title-47/section-54.409"
+  }
+ },
+ "fpl": {
+  "year": 2026,
+  "amounts": {
+   "contiguous": [
+    15960,
+    5680
+   ],
+   "AK": [
+    19950,
+    7100
+   ],
+   "HI": [
+    18360,
+    6530
+   ]
+  }
+ },
+ "snap": {
+  "period": "Federal fiscal year 2027 (October 1, 2026 to September 30, 2027)",
+  "gross_limit": 1.3,
+  "net_limit": 1.0,
+  "benefit_reduction": 0.3,
+  "earned_income_deduction": 0.2,
+  "medical_threshold": 35,
+  "asset_limit": 3000,
+  "asset_limit_elderly_disabled": 4750,
+  "max_allotment": {
+   "contiguous": {
+    "sizes": [
+     306,
+     562,
+     808,
+     1023,
+     1217,
+     1463,
+     1616,
+     1841
+    ],
+    "extra": 225
+   },
+   "HI": {
+    "sizes": [
+     496,
+     910,
+     1307,
+     1655
+    ],
+    "approximate_above": 4
+   },
+   "AK": {
+    "sizes": [
+     392
+    ],
+    "approximate_above": 1
+   }
+  },
+  "standard_deduction": {
+   "contiguous": {
+    "sizes": [
+     217,
+     217,
+     217,
+     229,
+     268,
+     308
+    ]
+   },
+   "AK": {
+    "sizes": [
+     371,
+     371,
+     371,
+     371,
+     371,
+     385
+    ]
+   },
+   "HI": {
+    "sizes": [
+     306,
+     306,
+     306,
+     306,
+     309,
+     354
+    ]
+   }
+  },
+  "shelter_cap": {
+   "contiguous": 769,
+   "AK": 1229,
+   "HI": 1036
+  },
+  "min_benefit": {
+   "contiguous": 25,
+   "AK": 31,
+   "HI": 39
+  },
+  "states": {
+   "AL": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": true,
+    "standard_medical": 175,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 637,
+     "other_utilities": 466,
+     "phone_only": 53
+    }
+   },
+   "AK": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 625,
+     "other_utilities": 193,
+     "phone_only": 26
+    }
+   },
+   "AZ": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 160,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": [
+      323,
+      323,
+      323,
+      438,
+      438,
+      438,
+      438,
+      438,
+      438,
+      438
+     ],
+     "other_utilities": [
+      154,
+      154,
+      154,
+      208,
+      208,
+      208,
+      208,
+      208,
+      208,
+      208
+     ],
+     "phone_only": 44
+    }
+   },
+   "AR": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 1.65,
+    "bbce_asset": 5500,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 155,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 342,
+     "other_utilities": 274,
+     "phone_only": 51
+    }
+   },
+   "CA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 150,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 686,
+     "other_utilities": 176,
+     "phone_only": 21
+    }
+   },
+   "CO": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 165,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 594,
+     "other_utilities": 377,
+     "phone_only": 97
+    }
+   },
+   "CT": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 976,
+     "other_utilities": 430,
+     "phone_only": 36
+    }
+   },
+   "DE": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 543,
+     "other_utilities": 369,
+     "phone_only": 24
+    }
+   },
+   "DC": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 384,
+     "other_utilities": 348,
+     "phone_only": 76
+    }
+   },
+   "FL": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 430,
+     "other_utilities": 348,
+     "phone_only": 56
+    }
+   },
+   "GA": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": true,
+    "standard_medical": 161,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 405,
+     "other_utilities": 358,
+     "phone_only": 47
+    }
+   },
+   "HI": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 0,
+     "other_utilities": 366,
+     "phone_only": 43
+    }
+   },
+   "ID": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 144,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 390,
+     "other_utilities": 133,
+     "phone_only": 49
+    }
+   },
+   "IL": {
+    "bbce_gross": 1.65,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 150,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 546,
+     "other_utilities": 457,
+     "phone_only": 67
+    }
+   },
+   "IN": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": 5000,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 486,
+     "other_utilities": 283,
+     "phone_only": 36
+    }
+   },
+   "IA": {
+    "bbce_gross": 1.6,
+    "bbce_gross_elderly_disabled": 1.6,
+    "bbce_asset": 15000,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 175,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 554,
+     "other_utilities": 292,
+     "phone_only": 36
+    }
+   },
+   "KS": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 140,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 469,
+     "other_utilities": 345,
+     "phone_only": 44
+    }
+   },
+   "KY": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 137,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 388,
+     "other_utilities": 331,
+     "phone_only": 64
+    }
+   },
+   "LA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": true,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 161,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 465,
+     "other_utilities": 258,
+     "phone_only": 76
+    }
+   },
+   "ME": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 1096,
+     "other_utilities": 598,
+     "phone_only": 114
+    }
+   },
+   "MD": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 572,
+     "other_utilities": 350,
+     "phone_only": 41
+    }
+   },
+   "MA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 155,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 914,
+     "other_utilities": 556,
+     "phone_only": 64
+    }
+   },
+   "MI": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 205,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 682,
+     "other_utilities": 300,
+     "phone_only": 31
+    }
+   },
+   "MN": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 667,
+     "other_utilities": 235,
+     "phone_only": 62
+    }
+   },
+   "MS": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 308,
+     "other_utilities": 228,
+     "phone_only": 50
+    }
+   },
+   "MO": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 135,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 509,
+     "other_utilities": 373,
+     "phone_only": 81
+    }
+   },
+   "MT": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 799,
+     "other_utilities": 267,
+     "phone_only": 34
+    }
+   },
+   "NE": {
+    "bbce_gross": 1.65,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": 25000,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 615,
+     "other_utilities": 321,
+     "phone_only": 54
+    }
+   },
+   "NV": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 446,
+     "other_utilities": 361,
+     "phone_only": 52
+    }
+   },
+   "NH": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 115,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 1018,
+     "other_utilities": 373,
+     "phone_only": 39
+    }
+   },
+   "NJ": {
+    "bbce_gross": 1.85,
+    "bbce_gross_elderly_disabled": 1.85,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 977,
+     "other_utilities": 505,
+     "phone_only": 33
+    }
+   },
+   "NM": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 419,
+     "other_utilities": 289,
+     "phone_only": 51
+    }
+   },
+   "NY": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 877,
+     "other_utilities": 355,
+     "phone_only": 32
+    },
+    "ny_gross": {
+     "dependent_care": 2,
+     "earned_income": 1.5
+    }
+   },
+   "NC": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": [
+      637,
+      699,
+      768,
+      837,
+      912,
+      912,
+      912,
+      912,
+      912,
+      912
+     ],
+     "other_utilities": [
+      392,
+      431,
+      474,
+      518,
+      564,
+      564,
+      564,
+      564,
+      564,
+      564
+     ],
+     "phone_only": 42
+    }
+   },
+   "ND": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 140,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 772,
+     "other_utilities": 286,
+     "phone_only": 35
+    }
+   },
+   "OH": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 766,
+     "other_utilities": 479,
+     "phone_only": 46
+    }
+   },
+   "OK": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 412,
+     "other_utilities": 354,
+     "phone_only": 49
+    }
+   },
+   "OR": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 170,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 515,
+     "other_utilities": 404,
+     "phone_only": 81
+    }
+   },
+   "PA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 857,
+     "other_utilities": 488,
+     "phone_only": 107
+    }
+   },
+   "RI": {
+    "bbce_gross": 1.85,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": true,
+    "bbce_net_test_elderly_disabled": true,
+    "bbce_small_household_net_exempt": true,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 183,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 844,
+     "other_utilities": 0,
+     "phone_only": 27
+    }
+   },
+   "SC": {
+    "bbce_gross": 1.3,
+    "bbce_gross_elderly_disabled": 1.3,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": true,
+    "standard_medical": 175,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 388,
+     "other_utilities": 265,
+     "phone_only": 27
+    }
+   },
+   "SD": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 165,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 950,
+     "other_utilities": 265,
+     "phone_only": 60
+    }
+   },
+   "TN": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": [
+      451,
+      466,
+      485,
+      503,
+      519,
+      536,
+      551,
+      568,
+      587,
+      602
+     ],
+     "other_utilities": [
+      162,
+      162,
+      162,
+      162,
+      162,
+      162,
+      162,
+      162,
+      162,
+      162
+     ],
+     "phone_only": 36
+    }
+   },
+   "TX": {
+    "bbce_gross": 1.65,
+    "bbce_gross_elderly_disabled": 1.65,
+    "bbce_asset": 5000,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 135,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 445,
+     "other_utilities": 400,
+     "phone_only": 62
+    }
+   },
+   "UT": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 514,
+     "other_utilities": 431,
+     "phone_only": 59
+    }
+   },
+   "VT": {
+    "bbce_gross": 1.85,
+    "bbce_gross_elderly_disabled": 1.85,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 156,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 1096,
+     "other_utilities": 311,
+     "phone_only": 37
+    }
+   },
+   "VA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 200,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": [
+      375,
+      375,
+      375,
+      476,
+      476,
+      476,
+      476,
+      476,
+      476,
+      476
+     ],
+     "other_utilities": 0,
+     "phone_only": 54
+    }
+   },
+   "WA": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": true,
+    "sua": {
+     "heating_cooling": 515,
+     "other_utilities": 406,
+     "phone_only": 58
+    }
+   },
+   "WV": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 518,
+     "other_utilities": 330,
+     "phone_only": 0
+    }
+   },
+   "WI": {
+    "bbce_gross": 2,
+    "bbce_gross_elderly_disabled": 2,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": null,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 870,
+     "other_utilities": 436,
+     "phone_only": 106
+    }
+   },
+   "WY": {
+    "bbce_gross": null,
+    "bbce_gross_elderly_disabled": null,
+    "bbce_asset": null,
+    "bbce_net_test": false,
+    "bbce_net_test_elderly_disabled": false,
+    "bbce_small_household_net_exempt": false,
+    "bbce_elderly_disabled_needs_all": false,
+    "standard_medical": 140,
+    "sua_without_bills_if_elderly_disabled": false,
+    "sua": {
+     "heating_cooling": 510,
+     "other_utilities": 340,
+     "phone_only": 57
+    }
+   }
+  }
+ },
+ "medicaid": {
+  "disregard": 0.0,
+  "states": {
+   "AL": {
+    "adult": null,
+    "parent": 0.18,
+    "pregnant": 1.46,
+    "infant": 1.46,
+    "child_1_5": 1.46,
+    "child_6_18": 1.46,
+    "young_adult": null,
+    "chip_child": 3.17,
+    "chip_pregnant": null
+   },
+   "AK": {
+    "adult": 1.38,
+    "parent": 1.36,
+    "pregnant": 2.3,
+    "infant": 2.08,
+    "child_1_5": 2.08,
+    "child_6_18": 2.08,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "AZ": {
+    "adult": 1.38,
+    "parent": 1.11,
+    "pregnant": 1.61,
+    "infant": 1.52,
+    "child_1_5": 1.46,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.3,
+    "chip_pregnant": null
+   },
+   "AR": {
+    "adult": 1.38,
+    "parent": 0.2,
+    "pregnant": 2.14,
+    "infant": 1.47,
+    "child_1_5": 1.47,
+    "child_6_18": 1.47,
+    "young_adult": null,
+    "chip_child": 2.16,
+    "chip_pregnant": null
+   },
+   "CA": {
+    "adult": 1.38,
+    "parent": 1.14,
+    "pregnant": 2.13,
+    "infant": 2.66,
+    "child_1_5": 2.66,
+    "child_6_18": 2.66,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "CO": {
+    "adult": 1.38,
+    "parent": 0.73,
+    "pregnant": 2.0,
+    "infant": 1.47,
+    "child_1_5": 1.47,
+    "child_6_18": 1.47,
+    "young_adult": null,
+    "chip_child": 2.65,
+    "chip_pregnant": 2.65
+   },
+   "CT": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.63,
+    "infant": 2.01,
+    "child_1_5": 2.01,
+    "child_6_18": 2.01,
+    "young_adult": null,
+    "chip_child": 3.23,
+    "chip_pregnant": null
+   },
+   "DE": {
+    "adult": 1.38,
+    "parent": 0.92,
+    "pregnant": 2.17,
+    "infant": 2.17,
+    "child_1_5": 1.47,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.17,
+    "chip_pregnant": null
+   },
+   "DC": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 3.24,
+    "infant": 3.24,
+    "child_1_5": 3.24,
+    "child_6_18": 3.24,
+    "young_adult": 2.21,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "FL": {
+    "adult": null,
+    "parent": 0.264,
+    "pregnant": 1.96,
+    "infant": 2.11,
+    "child_1_5": 1.45,
+    "child_6_18": 1.38,
+    "young_adult": 0.29,
+    "chip_child": 2.15,
+    "chip_pregnant": null
+   },
+   "GA": {
+    "adult": null,
+    "parent": 0.291,
+    "pregnant": 2.25,
+    "infant": 2.1,
+    "child_1_5": 1.54,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.52,
+    "chip_pregnant": null
+   },
+   "HI": {
+    "adult": 1.38,
+    "parent": 1.1,
+    "pregnant": 1.96,
+    "infant": 3.13,
+    "child_1_5": 3.13,
+    "child_6_18": 3.13,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "ID": {
+    "adult": 1.38,
+    "parent": 0.21,
+    "pregnant": 1.38,
+    "infant": 1.47,
+    "child_1_5": 1.47,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 1.9,
+    "chip_pregnant": null
+   },
+   "IL": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.13,
+    "infant": 3.18,
+    "child_1_5": 3.18,
+    "child_6_18": 3.18,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "IN": {
+    "adult": 1.38,
+    "parent": 0.22,
+    "pregnant": 2.13,
+    "infant": 2.13,
+    "child_1_5": 1.63,
+    "child_6_18": 1.63,
+    "young_adult": null,
+    "chip_child": 2.55,
+    "chip_pregnant": null
+   },
+   "IA": {
+    "adult": 1.38,
+    "parent": 0.54,
+    "pregnant": 3.8,
+    "infant": 3.05,
+    "child_1_5": 1.72,
+    "child_6_18": 1.72,
+    "young_adult": null,
+    "chip_child": 3.07,
+    "chip_pregnant": null
+   },
+   "KS": {
+    "adult": null,
+    "parent": 0.38,
+    "pregnant": 1.71,
+    "infant": 1.71,
+    "child_1_5": 1.54,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.55,
+    "chip_pregnant": null
+   },
+   "KY": {
+    "adult": 1.38,
+    "parent": 0.27,
+    "pregnant": 2.0,
+    "infant": 2.18,
+    "child_1_5": 2.18,
+    "child_6_18": 2.18,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": 2.18
+   },
+   "LA": {
+    "adult": 1.38,
+    "parent": 0.24,
+    "pregnant": 1.38,
+    "infant": 2.17,
+    "child_1_5": 2.17,
+    "child_6_18": 2.17,
+    "young_adult": null,
+    "chip_child": 2.55,
+    "chip_pregnant": null
+   },
+   "ME": {
+    "adult": 1.38,
+    "parent": 1.05,
+    "pregnant": 2.14,
+    "infant": 3.05,
+    "child_1_5": 3.05,
+    "child_6_18": 3.05,
+    "young_adult": 3.05,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "MD": {
+    "adult": 1.38,
+    "parent": 1.28,
+    "pregnant": 2.64,
+    "infant": 3.22,
+    "child_1_5": 3.22,
+    "child_6_18": 3.22,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "MA": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.05,
+    "infant": 2.05,
+    "child_1_5": 1.55,
+    "child_6_18": 1.55,
+    "young_adult": 1.55,
+    "chip_child": 3.05,
+    "chip_pregnant": null
+   },
+   "MI": {
+    "adult": 1.38,
+    "parent": 0.59,
+    "pregnant": 2.0,
+    "infant": 2.17,
+    "child_1_5": 2.17,
+    "child_6_18": 2.17,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "MN": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.83,
+    "infant": 2.88,
+    "child_1_5": 2.8,
+    "child_6_18": 2.8,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "MS": {
+    "adult": null,
+    "parent": 0.219,
+    "pregnant": 1.99,
+    "infant": 1.99,
+    "child_1_5": 1.48,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.14,
+    "chip_pregnant": null
+   },
+   "MO": {
+    "adult": 1.38,
+    "parent": 0.23,
+    "pregnant": 2.01,
+    "infant": 2.01,
+    "child_1_5": 1.53,
+    "child_6_18": 1.53,
+    "young_adult": null,
+    "chip_child": 3.05,
+    "chip_pregnant": 3.05
+   },
+   "MT": {
+    "adult": 1.38,
+    "parent": 0.29,
+    "pregnant": 1.62,
+    "infant": 1.48,
+    "child_1_5": 1.48,
+    "child_6_18": 1.48,
+    "young_adult": null,
+    "chip_child": 2.66,
+    "chip_pregnant": null
+   },
+   "NE": {
+    "adult": 1.38,
+    "parent": 0.63,
+    "pregnant": 1.99,
+    "infant": 2.18,
+    "child_1_5": 2.18,
+    "child_6_18": 2.18,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "NV": {
+    "adult": 1.38,
+    "parent": 0.35,
+    "pregnant": 2.05,
+    "infant": 1.65,
+    "child_1_5": 1.65,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.05,
+    "chip_pregnant": null
+   },
+   "NH": {
+    "adult": 1.38,
+    "parent": 0.67,
+    "pregnant": 2.01,
+    "infant": 3.23,
+    "child_1_5": 3.23,
+    "child_6_18": 3.23,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "NJ": {
+    "adult": 1.38,
+    "parent": 0.34,
+    "pregnant": 1.99,
+    "infant": 1.99,
+    "child_1_5": 1.47,
+    "child_6_18": 1.47,
+    "young_adult": null,
+    "chip_child": 3.55,
+    "chip_pregnant": 2.05
+   },
+   "NM": {
+    "adult": 1.38,
+    "parent": 0.47,
+    "pregnant": 2.55,
+    "infant": 3.05,
+    "child_1_5": 3.05,
+    "child_6_18": 2.45,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "NY": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.23,
+    "infant": 2.23,
+    "child_1_5": 1.54,
+    "child_6_18": 1.54,
+    "young_adult": 1.55,
+    "chip_child": 4.05,
+    "chip_pregnant": null
+   },
+   "NC": {
+    "adult": 1.38,
+    "parent": 1.38,
+    "pregnant": 2.01,
+    "infant": 2.16,
+    "child_1_5": 2.16,
+    "child_6_18": 2.16,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "ND": {
+    "adult": 1.38,
+    "parent": 0.53,
+    "pregnant": 1.75,
+    "infant": 2.05,
+    "child_1_5": 2.05,
+    "child_6_18": 2.05,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "OH": {
+    "adult": 1.38,
+    "parent": 0.95,
+    "pregnant": 2.05,
+    "infant": 2.11,
+    "child_1_5": 2.11,
+    "child_6_18": 2.11,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "OK": {
+    "adult": 1.38,
+    "parent": 0.46,
+    "pregnant": 2.1,
+    "infant": 2.1,
+    "child_1_5": 2.1,
+    "child_6_18": 2.1,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "OR": {
+    "adult": 1.38,
+    "parent": 0.42,
+    "pregnant": 1.9,
+    "infant": 3.05,
+    "child_1_5": 3.05,
+    "child_6_18": 3.05,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "PA": {
+    "adult": 1.38,
+    "parent": 0.38,
+    "pregnant": 2.2,
+    "infant": 2.2,
+    "child_1_5": 1.62,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 3.19,
+    "chip_pregnant": null
+   },
+   "RI": {
+    "adult": 1.38,
+    "parent": 1.21,
+    "pregnant": 1.95,
+    "infant": 2.66,
+    "child_1_5": 2.66,
+    "child_6_18": 2.66,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": 2.58
+   },
+   "SC": {
+    "adult": null,
+    "parent": 0.67,
+    "pregnant": 1.99,
+    "infant": 2.13,
+    "child_1_5": 2.13,
+    "child_6_18": 2.13,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "SD": {
+    "adult": 1.38,
+    "parent": 0.4,
+    "pregnant": 1.38,
+    "infant": 1.87,
+    "child_1_5": 1.87,
+    "child_6_18": 1.87,
+    "young_adult": null,
+    "chip_child": 2.09,
+    "chip_pregnant": null
+   },
+   "TN": {
+    "adult": null,
+    "parent": 1.05,
+    "pregnant": 2.55,
+    "infant": 2.0,
+    "child_1_5": 2.16,
+    "child_6_18": 2.16,
+    "young_adult": null,
+    "chip_child": 2.55,
+    "chip_pregnant": null
+   },
+   "TX": {
+    "adult": null,
+    "parent": 0.151,
+    "pregnant": 2.03,
+    "infant": 2.03,
+    "child_1_5": 1.49,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.06,
+    "chip_pregnant": null
+   },
+   "UT": {
+    "adult": 1.38,
+    "parent": 0.46,
+    "pregnant": 1.44,
+    "infant": 1.44,
+    "child_1_5": 1.44,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 2.05,
+    "chip_pregnant": null
+   },
+   "VT": {
+    "adult": 1.38,
+    "parent": 0.54,
+    "pregnant": 2.13,
+    "infant": 3.17,
+    "child_1_5": 3.17,
+    "child_6_18": 3.17,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   },
+   "VA": {
+    "adult": 1.38,
+    "parent": 0.54,
+    "pregnant": 1.48,
+    "infant": 1.48,
+    "child_1_5": 1.48,
+    "child_6_18": 1.48,
+    "young_adult": null,
+    "chip_child": 2.05,
+    "chip_pregnant": 2.05
+   },
+   "WA": {
+    "adult": 1.38,
+    "parent": 0.42,
+    "pregnant": 2.15,
+    "infant": 2.15,
+    "child_1_5": 2.15,
+    "child_6_18": 2.15,
+    "young_adult": null,
+    "chip_child": 3.17,
+    "chip_pregnant": null
+   },
+   "WV": {
+    "adult": 1.38,
+    "parent": 0.23,
+    "pregnant": 1.9,
+    "infant": 1.63,
+    "child_1_5": 1.46,
+    "child_6_18": 1.38,
+    "young_adult": null,
+    "chip_child": 3.05,
+    "chip_pregnant": 3.05
+   },
+   "WI": {
+    "adult": 1.0,
+    "parent": 1.0,
+    "pregnant": 3.06,
+    "infant": 3.06,
+    "child_1_5": 1.91,
+    "child_6_18": 1.56,
+    "young_adult": null,
+    "chip_child": 3.06,
+    "chip_pregnant": null
+   },
+   "WY": {
+    "adult": null,
+    "parent": 0.433,
+    "pregnant": 1.59,
+    "infant": 2.05,
+    "child_1_5": 2.05,
+    "child_6_18": 2.05,
+    "young_adult": null,
+    "chip_child": null,
+    "chip_pregnant": null
+   }
+  }
+ },
+ "wic": {
+  "income_limit": 1.85,
+  "child_age_limit": 5
+ },
+ "school_meals": {
+  "free_limit": 1.3,
+  "reduced_limit": 1.85,
+  "min_age": 5,
+  "max_age": 18,
+  "universal_states": [
+   "CA",
+   "CO",
+   "MA",
+   "ME",
+   "MI",
+   "MN",
+   "NM",
+   "NY",
+   "VT"
+  ]
+ },
+ "lifeline": {
+  "income_limit": 1.35,
+  "monthly_discount": 9.25
+ },
+ "eitc": {
+  "max": [
+   664,
+   4427,
+   7316,
+   8231
+  ],
+  "phase_in_rate": [
+   0.0765,
+   0.34,
+   0.4,
+   0.45
+  ],
+  "phaseout_rate": [
+   0.0765,
+   0.1598,
+   0.2106,
+   0.2106
+  ],
+  "phaseout_start": {
+   "single": [
+    10860,
+    23890,
+    23890,
+    23890
+   ],
+   "joint": [
+    18140,
+    31160,
+    31160,
+    31160
+   ]
+  },
+  "min_age": 25,
+  "max_age": 64
+ },
+ "ctc": {
+  "amount": 2200,
+  "other_dependent": 500,
+  "age_limit": 17,
+  "refundable_max": 1700,
+  "refundable_rate": 0.15,
+  "refundable_threshold": 2500,
+  "phaseout_start": {
+   "single": 200000,
+   "head": 200000,
+   "joint": 400000
+  },
+  "phaseout_rate": 0.05
+ },
+ "tax": {
+  "year": 2026,
+  "standard_deduction": {
+   "single": 16100,
+   "head": 24150,
+   "joint": 32200
+  },
+  "additional_aged": {
+   "single": 2050,
+   "head": 2050,
+   "joint": 1650
+  },
+  "senior_deduction": {
+   "amount": 6000,
+   "phaseout_rate": 0.06,
+   "phaseout_start": {
+    "single": 75000,
+    "head": 75000,
+    "joint": 150000
+   }
+  },
+  "brackets": {
+   "single": [
+    [
+     12400,
+     0.1
+    ],
+    [
+     50400,
+     0.12
+    ],
+    [
+     105700,
+     0.22
+    ],
+    [
+     201775,
+     0.24
+    ],
+    [
+     256225,
+     0.32
+    ],
+    [
+     640600,
+     0.35
+    ],
+    [
+     null,
+     0.37
+    ]
+   ],
+   "head": [
+    [
+     17700,
+     0.1
+    ],
+    [
+     67450,
+     0.12
+    ],
+    [
+     105700,
+     0.22
+    ],
+    [
+     201750,
+     0.24
+    ],
+    [
+     256200,
+     0.32
+    ],
+    [
+     640600,
+     0.35
+    ],
+    [
+     null,
+     0.37
+    ]
+   ],
+   "joint": [
+    [
+     24800,
+     0.1
+    ],
+    [
+     100800,
+     0.12
+    ],
+    [
+     211400,
+     0.22
+    ],
+    [
+     403550,
+     0.24
+    ],
+    [
+     512450,
+     0.32
+    ],
+    [
+     768700,
+     0.35
+    ],
+    [
+     null,
+     0.37
+    ]
+   ]
+  },
+  "social_security": {
+   "base": {
+    "single": 25000,
+    "joint": 32000
+   },
+   "adjusted_base": {
+    "single": 34000,
+    "joint": 44000
+   }
+  }
+ }
+}

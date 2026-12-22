@@ -1,0 +1,48 @@
+{
+ "rules": {
+  "n": 20,
+  "all_fields_right": 1.0,
+  "field_accuracy": 1.0,
+  "per_field": {
+   "state": 1.0,
+   "size": 1.0,
+   "adult_ages": 1.0,
+   "child_ages": 1.0,
+   "earned": 1.0,
+   "unearned": 1.0,
+   "rent": 1.0,
+   "childcare": 1.0,
+   "medical": 1.0,
+   "child_support": 1.0,
+   "assets": 1.0,
+   "pregnant": 1.0,
+   "disabled": 1.0,
+   "utilities": 1.0,
+   "asks": 1.0
+  },
+  "misses": []
+ },
+ "model + rules": {
+  "n": 20,
+  "all_fields_right": 1.0,
+  "field_accuracy": 1.0,
+  "per_field": {
+   "state": 1.0,
+   "size": 1.0,
+   "adult_ages": 1.0,
+   "child_ages": 1.0,
+   "earned": 1.0,
+   "unearned": 1.0,
+   "rent": 1.0,
+   "childcare": 1.0,
+   "medical": 1.0,
+   "child_support": 1.0,
+   "assets": 1.0,
+   "pregnant": 1.0,
+   "disabled": 1.0,
+   "utilities": 1.0,
+   "asks": 1.0
+  },
+  "misses": []
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "households": 400,
+ "all_programs_agree": 0.948,
+ "programs": {
+  "snap": {
+   "compared": 400,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 0.978,
+   "median_abs_error": 0.0
+  },
+  "medicaid": {
+   "compared": 932,
+   "agreement": 0.997,
+   "missed": 1,
+   "extra": 2
+  },
+  "chip": {
+   "compared": 1044,
+   "agreement": 0.998,
+   "missed": 1,
+   "extra": 1
+  },
+  "wic": {
+   "compared": 1044,
+   "agreement": 0.999,
+   "missed": 0,
+   "extra": 1
+  },
+  "school_meals": {
+   "compared": 186,
+   "agreement": 0.973,
+   "missed": 5,
+   "extra": 0
+  },
+  "lifeline": {
+   "compared": 400,
+   "agreement": 0.983,
+   "missed": 7,
+   "extra": 0
+  },
+  "eitc": {
+   "compared": 400,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 0.994,
+   "median_abs_error": 0.0
+  },
+  "ctc": {
+   "compared": 400,
+   "agreement": 1.0,
+   "missed": 0,
+   "extra": 0,
+   "amount_within_10": 1.0,
+   "median_abs_error": 0.0
+  }
+ },
+ "disagreements": [
+  "h0211 ND school_meals: ours PAID theirs FREE",
+  "h0231 DE medicaid person 3 (age 4): ours False theirs True",
+  "h0231 DE chip person 3 (age 4): ours True theirs False",
+  "h0234 DE chip person 1 (age 18): ours False theirs True",
+  "h0236 NJ snap: ours 25 theirs 95",
+  "h0299 HI wic person 0 (age 31): ours True theirs False",
+  "h0317 AR school_meals: ours REDUCED theirs FREE",
+  "h0328 AK snap: ours 120 theirs 109",
+  "h0356 KS lifeline: ours False theirs True",
+  "h0373 OH school_meals: ours REDUCED theirs FREE",
+  "h0392 GA medicaid person 0 (age 27): ours True theirs False",
+  "h0392 GA medicaid person 1 (age 26): ours True theirs False",
+  "h0399 WY lifeline: ours False theirs True",
+  "h0414 UT lifeline: ours False theirs True",
+  "h0415 AK snap: ours 1459 theirs 1444",
+  "h0430 NJ snap: ours 60 theirs 95",
+  "h0496 KS lifeline: ours False theirs True",
+  "h0503 KS lifeline: ours False theirs True",
+  "h0505 OR school_meals: ours PAID theirs FREE",
+  "h0534 AK snap: ours 530 theirs 516",
+  "h0534 AK eitc: ours 3423 theirs 3104",
+  "h0545 NC school_meals: ours REDUCED theirs FREE",
+  "h0583 ID lifeline: ours False theirs True",
+  "h0593 TX lifeline: ours False theirs True"
+ ]
+}
